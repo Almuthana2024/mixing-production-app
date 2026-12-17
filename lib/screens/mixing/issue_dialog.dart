@@ -7,11 +7,10 @@ import '../../data/model/mixing.dart';
 import '../../widgets/common_widgets.dart';
 
 class _LineDraft {
-  _LineDraft(this.component, this.label, this.items, this.kind, String defQty, String defBatch, this.defId) {
-    qty = TextEditingController(text: defQty);
-    batch = TextEditingController(text: defBatch);
-    selectedId = defId;
-  }
+  _LineDraft(this.component, this.label, this.items, this.kind, String defQty, String defBatch, String defId)
+      : qty = TextEditingController(text: defQty),
+        batch = TextEditingController(text: defBatch),
+        selectedId = defId;
   final String component;
   final String label;
   final List<RefEntity> items;
